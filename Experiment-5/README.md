@@ -37,10 +37,27 @@
 
  ----------------------------------------------------------------------------------
 | Age    |  Glucose  | Cholesterol  | BMI         | Blood Pressure  |    Disease   | 
-| ______ |  _______  | ___________  |  ______     | _____________   | ___________  |
+|------- | --------- | -----------  | ---------   | --------------- | ------------ |
 | 31.458 |   76.296  |     146.79   |    21.861   |    118.62       |  {'Healthy'} |
 |     18 |   84.017  |     183.69   |    22.122   |    122.42       |  {'Healthy'} |
 | 28.852 |   88.579  |     182.32   |    23.039   |    109.58       |  {'Healthy'} |
 | 36.183 |   90.658  |     170.48   |    19.422   |    102.73       |  {'Healthy'} |
 |  24.95 |   87.701  |     176.76   |    23.777   |    115.1        |  {'Healthy'} |
 ------------------------------------------------------------------------------------
+
+1. Training samples: 240
+2. Testing samples: 60
+
+Missing values handled using training medians.
+Decision tree training completed.
+
+## CLASSIFICATION RESULTS
+1. Correct predictions: 57
+2. Total test samples: 60
+3. Test accuracy: 95.00%
+
+## CLASS-WISE METRICS
+1. Healthy: Precision = 0.952, Recall = 1.000, F1 = 0.976
+2. HighRisk: Precision = 0.950, Recall = 0.950, F1 = 0.950
+3. ModerateRisk: Precision = 0.947, Recall = 0.900, F1 = 0.923
+
